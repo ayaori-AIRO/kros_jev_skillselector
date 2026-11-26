@@ -1,0 +1,50 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Perspective = {
+                double3 position = (1.5, -0.65, 1.68)
+                double3 target = (-0.03, -0.12, 0.94)
+            }
+            string boundCamera = "/OmniverseKit_Persp"
+        }
+    }
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @../../../scenes/04_drawer_v2.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "obstacle"
+    {
+        quatf xformOp:orient = (1, 0, 0, 0)
+        quatf xformOp:orient.timeSamples = {
+            0: (1, 0, 0, 0),
+            1: (1, 0, 0, 0),
+        }
+        double3 xformOp:translate.timeSamples = {
+            0: (0.13, -0.12, 0.7525),
+            1: (0.13, -0.12, 0.7525),
+        }
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    over "block"
+    {
+        quatf xformOp:orient = (1, 0, 0, 0)
+        quatf xformOp:orient.timeSamples = {
+            0: (1, 0, 0, 0),
+            1: (1, 0, 0, 0),
+        }
+        double3 xformOp:translate.timeSamples = {
+            0: (0.05, 0.133, 0.7535),
+            1: (0.05, 0.133, 0.7535),
+        }
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+}
+

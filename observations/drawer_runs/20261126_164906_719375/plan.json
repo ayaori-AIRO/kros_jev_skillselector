@@ -1,0 +1,88 @@
+{
+  "selectors": [
+    "llm",
+    "jev",
+    "luna"
+  ],
+  "plan_ko": [
+    "장애물을 받침이 있는 지정 위치에 옮겨 내려놓아 위에서 두 번째 서랍이 열리는 경로를 비운다.",
+    "그리퍼가 빈 상태에서 위에서 두 번째 서랍을 연다.",
+    "서랍 안의 블록을 잡고 들어 올려 수납장 바깥의 높은 픽업 지점으로 옮긴 뒤 계속 잡고 있는다.",
+    "블록을 잡은 채 두 번째 서랍 밖으로 들어 올린 상태에서 완료를 선언한다."
+  ],
+  "planning_seconds": 10.298047025993583,
+  "scene": "04_drawer_v2",
+  "planner": "gpt-6.2-sol",
+  "backend": "codex_cli",
+  "instruction": "두 번째 서랍 안에 있는 블록을 꺼내줘.",
+  "rules": "Drawers are numbered from the top. Positions are known world coordinates in metres. A swept-volume obstruction must be cleared before opening a drawer. Parking is a supported placement site. Pickup is a raised waypoint outside the cabinet. Success means the block is held and lifted outside drawer_2. After success declare completion.",
+  "skills": {
+    "move_to": "Move the gripper to a named target, carrying the held item.",
+    "grasp": "Grasp the loose object at the gripper; no automatic lift.",
+    "release": "Put the held item down at the current supported location.",
+    "open": "Pull the specified drawer open at its handle, with an empty gripper.",
+    "close": "Push the specified drawer shut at its handle, with an empty gripper.",
+    "done": "Declare that the requested block is held and retrieved outside its drawer.",
+    "give_up": "Stop when the goal cannot be achieved."
+  },
+  "initial": {
+    "positions_m": {
+      "obstacle": [
+        0.13,
+        -0.12,
+        0.7525
+      ],
+      "block": [
+        0.05,
+        0.133,
+        0.7535
+      ],
+      "drawer_1": [
+        0.05,
+        -0.034999999999999996,
+        0.966
+      ],
+      "drawer_2": [
+        0.05,
+        -0.034999999999999996,
+        0.8049999999999999
+      ],
+      "parking": [
+        0.255,
+        -0.29,
+        0.7525
+      ],
+      "pickup": [
+        0.18,
+        -0.28,
+        1.03
+      ]
+    },
+    "gripper_at": "home",
+    "gripper_xyz": [
+      -0.04141549173501092,
+      -0.31342369183029095,
+      1.376790508865437
+    ],
+    "held": null,
+    "block_inside": "drawer_2",
+    "drawers": {
+      "drawer_1": {
+        "open": false,
+        "sweep_blocked": false
+      },
+      "drawer_2": {
+        "open": false,
+        "sweep_blocked": true
+      }
+    },
+    "goal_satisfied": false
+  },
+  "plan": [
+    "Move the obstruction to the supported parking site and set it down, clearing the second drawer’s opening path.",
+    "Open the second drawer with the gripper empty.",
+    "Grasp the block inside the drawer and lift it out to the raised pickup point outside the cabinet, keeping it held.",
+    "Declare completion once the block is held and lifted outside the second drawer."
+  ],
+  "plan_hash": "7399d755c6269c985e3b13fb6b66642231c3a1bfe8e1b538e56619afd2cb0eed"
+}

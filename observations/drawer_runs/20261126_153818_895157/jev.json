@@ -1,0 +1,2274 @@
+{
+  "selector": "jev",
+  "model": "jev-latest",
+  "plan_hash": "6df46a049f114af1a70a4beb49ea08b427c11fe5299c21b5f15baf90614a705c",
+  "steps": [
+    {
+      "action": "move_to(obstacle)",
+      "outcome": "accepted",
+      "selection_seconds": 0.24672652198933065,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "home",
+        "gripper_xyz": [
+          -0.04141549173501092,
+          -0.31342369183029095,
+          1.376790508865437
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 0,
+      "end_frame": 178
+    },
+    {
+      "action": "move_to(parking)",
+      "outcome": "accepted",
+      "selection_seconds": 0.24537133300327696,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 178,
+      "end_frame": 286
+    },
+    {
+      "action": "release()",
+      "outcome": "The gripper is empty",
+      "selection_seconds": 0.26220570800069254,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 286,
+      "end_frame": 310
+    },
+    {
+      "action": "open(drawer_2)",
+      "outcome": "Move the empty gripper to this drawer handle first",
+      "selection_seconds": 0.29364331599208526,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 310,
+      "end_frame": 334
+    },
+    {
+      "action": "move_to(drawer_2)",
+      "outcome": "accepted",
+      "selection_seconds": 0.2788631259900285,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 334,
+      "end_frame": 452
+    },
+    {
+      "action": "open(drawer_2)",
+      "outcome": "Obstacle intersects this drawer's swept volume",
+      "selection_seconds": 0.31194802100071684,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 452,
+      "end_frame": 476
+    },
+    {
+      "action": "move_to(obstacle)",
+      "outcome": "accepted",
+      "selection_seconds": 0.29041318799136207,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 476,
+      "end_frame": 580
+    },
+    {
+      "action": "move_to(parking)",
+      "outcome": "accepted",
+      "selection_seconds": 0.2397191140044015,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 580,
+      "end_frame": 688
+    },
+    {
+      "action": "open(drawer_2)",
+      "outcome": "Move the empty gripper to this drawer handle first",
+      "selection_seconds": 0.260382155989646,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 688,
+      "end_frame": 712
+    },
+    {
+      "action": "move_to(drawer_2)",
+      "outcome": "accepted",
+      "selection_seconds": 0.201409268003772,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 712,
+      "end_frame": 830
+    },
+    {
+      "action": "open(drawer_2)",
+      "outcome": "Obstacle intersects this drawer's swept volume",
+      "selection_seconds": 0.2952257230062969,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 830,
+      "end_frame": 854
+    },
+    {
+      "action": "move_to(obstacle)",
+      "outcome": "accepted",
+      "selection_seconds": 0.31952522200299427,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 854,
+      "end_frame": 958
+    },
+    {
+      "action": "move_to(parking)",
+      "outcome": "accepted",
+      "selection_seconds": 0.411045307002496,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 958,
+      "end_frame": 1066
+    },
+    {
+      "action": "move_to(drawer_2)",
+      "outcome": "accepted",
+      "selection_seconds": 0.33849449500849005,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1066,
+      "end_frame": 1184
+    },
+    {
+      "action": "open(drawer_2)",
+      "outcome": "Obstacle intersects this drawer's swept volume",
+      "selection_seconds": 0.2739251279999735,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1184,
+      "end_frame": 1208
+    },
+    {
+      "action": "move_to(obstacle)",
+      "outcome": "accepted",
+      "selection_seconds": 0.2687418730056379,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1208,
+      "end_frame": 1312
+    },
+    {
+      "action": "move_to(parking)",
+      "outcome": "accepted",
+      "selection_seconds": 0.31463832200097386,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "obstacle",
+        "gripper_xyz": [
+          0.13,
+          -0.12,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1312,
+      "end_frame": 1420
+    },
+    {
+      "action": "move_to(drawer_2)",
+      "outcome": "accepted",
+      "selection_seconds": 0.284728055994492,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "parking",
+        "gripper_xyz": [
+          0.255,
+          -0.29,
+          0.7525
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1420,
+      "end_frame": 1538
+    },
+    {
+      "action": "open(drawer_2)",
+      "outcome": "Obstacle intersects this drawer's swept volume",
+      "selection_seconds": 0.24603570200270042,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1538,
+      "end_frame": 1562
+    },
+    {
+      "action": "give_up",
+      "outcome": "accepted",
+      "selection_seconds": 0.30521076900186017,
+      "before": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "after": {
+        "positions_m": {
+          "obstacle": [
+            0.13,
+            -0.12,
+            0.7525
+          ],
+          "block": [
+            0.05,
+            0.133,
+            0.7535
+          ],
+          "drawer_1": [
+            0.05,
+            -0.034999999999999996,
+            0.966
+          ],
+          "drawer_2": [
+            0.05,
+            -0.034999999999999996,
+            0.8049999999999999
+          ],
+          "parking": [
+            0.255,
+            -0.29,
+            0.7525
+          ],
+          "pickup": [
+            0.18,
+            -0.28,
+            1.03
+          ]
+        },
+        "gripper_at": "drawer_2",
+        "gripper_xyz": [
+          0.05,
+          -0.034999999999999996,
+          0.8049999999999999
+        ],
+        "held": null,
+        "block_inside": "drawer_2",
+        "drawers": {
+          "drawer_1": {
+            "open": false,
+            "sweep_blocked": false
+          },
+          "drawer_2": {
+            "open": false,
+            "sweep_blocked": true
+          }
+        },
+        "goal_satisfied": false
+      },
+      "start_frame": 1562,
+      "end_frame": 1586
+    }
+  ],
+  "stop": "give_up",
+  "retrieved": false,
+  "success": false,
+  "decisions": 20,
+  "rejected": 7,
+  "selection_seconds": 5.688252348991227,
+  "mean_selection_seconds": 0.28441261744956137
+}

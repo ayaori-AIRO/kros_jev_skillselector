@@ -1,0 +1,79 @@
+{
+  "planner": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "temperature": 0,
+  "seed": 42,
+  "instruction": "두 번째 서랍 안에 있는 블록을 꺼내줘.",
+  "rules": "Drawers are numbered from the top. Positions are known world coordinates in metres. A swept-volume obstruction must be cleared before opening a drawer. Parking is a supported placement site. Pickup is a raised waypoint outside the cabinet. Success means the block is held and lifted outside drawer_2. After success declare completion.",
+  "skills": {
+    "move_to": "Move the gripper to a named target, carrying the held item.",
+    "grasp": "Grasp the loose object at the gripper; no automatic lift.",
+    "release": "Put the held item down at the current supported location.",
+    "open": "Pull the specified drawer open at its handle, with an empty gripper.",
+    "close": "Push the specified drawer shut at its handle, with an empty gripper.",
+    "done": "Declare that the requested block is held and retrieved outside its drawer.",
+    "give_up": "Stop when the goal cannot be achieved."
+  },
+  "initial": {
+    "positions_m": {
+      "obstacle": [
+        0.045,
+        -0.12,
+        0.7525
+      ],
+      "block": [
+        0.05,
+        0.11000000000000001,
+        0.7535
+      ],
+      "drawer_1": [
+        0.05,
+        -0.012999999999999998,
+        0.966
+      ],
+      "drawer_2": [
+        0.05,
+        -0.012999999999999998,
+        0.8049999999999999
+      ],
+      "parking": [
+        -0.25,
+        0.015,
+        0.7525
+      ],
+      "pickup": [
+        0.18,
+        -0.28,
+        1.03
+      ]
+    },
+    "gripper_at": "home",
+    "gripper_xyz": [
+      -0.04141549173501092,
+      -0.31342369183029095,
+      1.376790508865437
+    ],
+    "held": null,
+    "block_inside": "drawer_2",
+    "drawers": {
+      "drawer_1": {
+        "open": false,
+        "sweep_blocked": false
+      },
+      "drawer_2": {
+        "open": false,
+        "sweep_blocked": true
+      }
+    },
+    "goal_satisfied": false
+  },
+  "plan": [
+    "Check if drawer_2 is obstructed; confirm that the swept-volume obstruction at [0.045, -0.12, 0.7525] is blocking access to drawer_2.",
+    "Clear the obstruction at [0.045, -0.12, 0.7525] by moving the gripper to the obstruction and performing a sweep or removal action (if supported by skills).",
+    "Open drawer_2 by executing the 'open' skill on drawer_2, ensuring the gripper is empty and the drawer is fully opened.",
+    "Grasp the block located at [0.05, 0.11000000000000001, 0.7535] inside drawer_2 after it has been opened.",
+    "Move the gripper with the block to the pickup waypoint at [0.18, -0.28, 1.03], carrying the block.",
+    "Release the block at the parking location at [-0.25, 0.015, 0.7525] to complete the retrieval.",
+    "Declare completion using the 'done' skill, confirming that the block is now held and lifted outside drawer_2."
+  ],
+  "plan_hash": "11833e8ac91e19788e3c79bf27e1bb53679852ade7658a397dcc016edcd47a6e"
+}

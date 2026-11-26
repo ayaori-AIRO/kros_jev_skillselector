@@ -1,0 +1,146 @@
+{
+  "state": {
+    "request": "파란 블록을 집어줘",
+    "inventory": [
+      {
+        "label": "tan box with white tape",
+        "situation": "A tan cardboard box with a single white tape strip across its top surface, resting on a flat surface. A small, square, tan object is visible on the left side of the box, possibly a label or a small box. The box is partially in shadow, with light coming from the left, casting a shadow to the right. The box is not occluded by anything else."
+      },
+      {
+        "label": "blue cube",
+        "situation": "A small, solid blue cube standing upright on the surface behind the tan box. It is positioned near the back wall and is partially in shadow. The cube is not occluded by any other object."
+      },
+      {
+        "label": "brown surface",
+        "situation": "A flat, brown surface that serves as the floor or table. It is partially illuminated by light from the left, casting shadows to the right. The surface is occupied by the tan box and the blue cube. The surface is not occluded by any other object."
+      },
+      {
+        "label": "gray wall",
+        "situation": "A plain, gray wall that forms the background of the scene. It is partially in shadow, with a distinct shadow cast by the blue cube. The wall is not occluded by any other object."
+      },
+      {
+        "label": "dark gray wall",
+        "situation": "A dark gray wall that forms the right side of the scene, meeting the gray wall at a corner. It is mostly in shadow, with a small area of light visible near the bottom right. The wall is not occluded by any other object."
+      }
+    ],
+    "selection": {
+      "target": "blue cube",
+      "obstacle": "tan box with white tape"
+    },
+    "detections": [
+      {
+        "label": "tan box with white tape",
+        "score": 0.6397920250892639,
+        "box": [
+          141.43136596679688,
+          228.13658142089844,
+          445.2563781738281,
+          479.4716796875
+        ],
+        "depth_m": 0.6058452725410461,
+        "fixture": "box"
+      },
+      {
+        "label": "blue cube",
+        "score": 0.9345764517784119,
+        "box": [
+          306.1553649902344,
+          200.34075927734375,
+          334.19354248046875,
+          240.203369140625
+        ],
+        "depth_m": 0.9798968434333801,
+        "fixture": "block"
+      },
+      {
+        "label": "brown surface",
+        "score": 0.6445480585098267,
+        "box": [
+          442.6786804199219,
+          429.33428955078125,
+          586.03369140625,
+          479.98468017578125
+        ],
+        "depth_m": 1.3971163034439087,
+        "fixture": null
+      },
+      {
+        "label": "brown surface",
+        "score": 0.9224823117256165,
+        "box": [
+          0.6587409973144531,
+          189.37460327148438,
+          638.865478515625,
+          479.5040588378906
+        ],
+        "depth_m": 0.8379742503166199,
+        "fixture": null
+      },
+      {
+        "label": "gray wall",
+        "score": 0.9416635632514954,
+        "box": [
+          480.11773681640625,
+          0.5008077621459961,
+          640.925537109375,
+          269.6807556152344
+        ],
+        "depth_m": 1.139770746231079,
+        "fixture": null
+      },
+      {
+        "label": "gray wall",
+        "score": 0.9611205458641052,
+        "box": [
+          -0.11362075805664062,
+          0.3408193588256836,
+          514.9297485351562,
+          297.7527160644531
+        ],
+        "depth_m": 1.019645094871521,
+        "fixture": null
+      },
+      {
+        "label": "dark gray wall",
+        "score": 0.5975461006164551,
+        "box": [
+          537.8478393554688,
+          374.1265563964844,
+          643.1189575195312,
+          480.31683349609375
+        ],
+        "depth_m": 1.2717198133468628,
+        "fixture": null
+      },
+      {
+        "label": "dark gray wall",
+        "score": 0.9451444149017334,
+        "box": [
+          480.0207824707031,
+          0.5308628082275391,
+          640.760986328125,
+          269.474365234375
+        ],
+        "depth_m": 1.1399059295654297,
+        "fixture": null
+      },
+      {
+        "label": "dark gray wall",
+        "score": 0.8414091467857361,
+        "box": [
+          -0.7002639770507812,
+          0.3580284118652344,
+          515.1625366210938,
+          297.9496765136719
+        ],
+        "depth_m": 1.019517421722412,
+        "fixture": null
+      }
+    ],
+    "foreground_occluder_confirmed": true,
+    "fixture_context": "The registered cardboard box is loose training equipment with a gripping tab. Shelf parts are fixed. Unknown items have no movement permission."
+  },
+  "jev": "move",
+  "simulation_action": "move",
+  "verification": "GUI integration test using a fixed move response; no Jev API request."
+}

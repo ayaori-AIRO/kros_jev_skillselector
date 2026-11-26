@@ -1,0 +1,6 @@
+{
+  "status": "planner_error",
+  "planner": "gpt-4.1-mini",
+  "error": "OpenAI HTTP 429 (credit_balance_exhausted)",
+  "completed_trials": 0
+}

@@ -1,0 +1,1 @@
+[["move_to(obstacle)", 0, 166], ["grasp()", 166, 192], ["move_to(parking)", 192, 338], ["release()", 338, 364], ["move_to(drawer_2)", 364, 470], ["open(drawer_2)", 470, 542], ["move_to(block)", 542, 642], ["grasp()", 642, 670], ["move_to(pickup)", 670, 776], ["done", 776, 788]]

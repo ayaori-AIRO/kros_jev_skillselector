@@ -1,0 +1,26 @@
+{
+  "llm": {
+    "selector": "llm",
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "plan_hash": "11833e8ac91e19788e3c79bf27e1bb53679852ade7658a397dcc016edcd47a6e",
+    "stop": "step_limit",
+    "retrieved": false,
+    "success": false,
+    "decisions": 20,
+    "rejected": 0,
+    "selection_seconds": 13.781392825971125,
+    "mean_selection_seconds": 0.6890696412985562
+  },
+  "jev": {
+    "selector": "jev",
+    "model": "jev-latest",
+    "plan_hash": "11833e8ac91e19788e3c79bf27e1bb53679852ade7658a397dcc016edcd47a6e",
+    "stop": "give_up",
+    "retrieved": false,
+    "success": false,
+    "decisions": 2,
+    "rejected": 0,
+    "selection_seconds": 0.6927389839984244,
+    "mean_selection_seconds": 0.3463694919992122
+  }
+}

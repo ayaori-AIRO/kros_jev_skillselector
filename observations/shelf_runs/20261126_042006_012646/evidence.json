@@ -1,0 +1,45 @@
+{
+  "request": "블록",
+  "inventory": [
+    {
+      "label": "tan box",
+      "situation": "A tan cardboard box with a white tape stripe across its top surface, resting on a tan surface. A small tan rectangular object is visible on the left side of the box's top. The box is partially in shadow, with light coming from the right, casting a shadow to the left. The box is not occluded by anything else."
+    },
+    {
+      "label": "blue cube",
+      "situation": "A small, solid blue cube standing upright on the tan surface, positioned behind the tan box. It is partially in shadow, with the light source coming from the right, casting a shadow to its left. The cube is not occluded by anything else."
+    }
+  ],
+  "selection": {
+    "target": "blue cube",
+    "obstacle": "tan box"
+  },
+  "detections": [
+    {
+      "label": "tan box",
+      "score": 0.9235928058624268,
+      "box": [
+        141.46527099609375,
+        228.12718200683594,
+        445.4350280761719,
+        478.85504150390625
+      ],
+      "depth_m": 0.6063003540039062,
+      "fixture": "box"
+    },
+    {
+      "label": "blue cube",
+      "score": 0.9365094900131226,
+      "box": [
+        306.18939208984375,
+        200.314453125,
+        334.1600341796875,
+        240.18350219726562
+      ],
+      "depth_m": 0.9799038171768188,
+      "fixture": "block"
+    }
+  ],
+  "foreground_occluder_confirmed": true,
+  "fixture_context": "The registered cardboard box is loose training equipment with a gripping tab. Shelf parts are fixed. Unknown items have no movement permission."
+}

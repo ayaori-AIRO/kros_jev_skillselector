@@ -1,0 +1,38 @@
+{
+  "llm": {
+    "selector": "llm",
+    "model": "gpt-6.2-sol",
+    "plan_hash": "e07e90a1f84f0787788b690933d09a5862ddb36ecba21a2c7edffa39a36042dd",
+    "stop": "done",
+    "retrieved": true,
+    "success": true,
+    "decisions": 10,
+    "rejected": 0,
+    "selection_seconds": 62.77863213699311,
+    "mean_selection_seconds": 6.277863213699311
+  },
+  "jev": {
+    "selector": "jev",
+    "model": "jev-1.14.0",
+    "plan_hash": "e07e90a1f84f0787788b690933d09a5862ddb36ecba21a2c7edffa39a36042dd",
+    "stop": "done",
+    "retrieved": true,
+    "success": true,
+    "decisions": 12,
+    "rejected": 2,
+    "selection_seconds": 3.1667271479818737,
+    "mean_selection_seconds": 0.26389392899848946
+  },
+  "luna": {
+    "selector": "luna",
+    "model": "gpt-6-luna",
+    "plan_hash": "e07e90a1f84f0787788b690933d09a5862ddb36ecba21a2c7edffa39a36042dd",
+    "stop": "done",
+    "retrieved": true,
+    "success": true,
+    "decisions": 11,
+    "rejected": 1,
+    "selection_seconds": 71.49747244200262,
+    "mean_selection_seconds": 6.499770222000238
+  }
+}
